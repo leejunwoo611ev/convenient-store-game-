@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 24시: 진상 손님 판독기",
+  "description": "심야 편의점 카운터에서 손님 정보와 신분증·쿠폰·영수증의 모순을 찾아 승인 또는 거절하는 서류 판독 웹 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
